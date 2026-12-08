@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{Macro-F1 on Edge-IIoTset (vector-disjoint split) ($\alpha=0.5$, 20\% malicious gateways), mean of the last five rounds over ten seeds (five seeds for rows marked $^{5}$). 95\% CI half-widths range from 0.001 to 0.112 (median 0.029); every cell with its CI is in the repository. Bold: best mean in the column. $^{\dagger}$/$^{\ast}$: EDGuard significantly better/worse than that rule (paired Wilcoxon, Holm-corrected within each attack, $p<0.05$). ``Mean'' averages the nine attacks and excludes the no-attack column.}
+\label{tab:main_edge}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccccccccccc}
+\toprule
+Rule & No attack & LF & TLF & SF$\times$1 & SF$\times$3 & LIE & Min-Max & Sybil & Backdoor & Adaptive & Mean\\
+\midrule
+FedAvg & 0.390 & 0.343 & 0.326 & 0.366 & 0.271 & 0.390 & 0.380 & 0.080$^{\dagger}$ & 0.394 & 0.343 & 0.322\\
+Median & \textbf{0.405} & 0.353 & 0.355 & 0.389 & 0.392 & 0.389 & 0.395 & 0.353 & 0.405 & 0.354 & 0.376\\
+Trim. mean & 0.392 & 0.342 & 0.327 & 0.394 & 0.394 & 0.391 & 0.378 & 0.342 & 0.392 & 0.342 & 0.367\\
+Multi-Krum & 0.389 & 0.375 & 0.356 & 0.389 & 0.398 & 0.385 & 0.385 & 0.375 & 0.388 & 0.362 & 0.379\\
+Bulyan & 0.389 & 0.352 & 0.339 & 0.389 & 0.399 & 0.370 & 0.379 & 0.352 & 0.392 & 0.347 & 0.369\\
+Geo. median & 0.391 & 0.372 & 0.323 & 0.390 & 0.392 & 0.389 & 0.387 & 0.372 & 0.392 & 0.372 & 0.376\\
+CClip & 0.392 & 0.346 & 0.316 & 0.393 & 0.286 & 0.392 & 0.384 & 0.346 & 0.392 & 0.346 & 0.356\\
+DnC$^{5}$ & 0.394 & \textbf{0.389} & 0.337 & \textbf{0.409} & \textbf{0.407} & 0.385 & 0.389 & \textbf{0.389} & \textbf{0.407} & 0.360 & 0.386\\
+FoolsGold & 0.366 & 0.368 & 0.342 & 0.253 & 0.186$^{\dagger}$ & 0.369 & 0.367 & 0.368 & 0.354 & 0.365 & 0.330\\
+FLTrust & 0.394 & 0.381 & 0.360 & 0.383 & 0.385 & 0.378 & 0.373 & 0.381 & 0.384 & 0.380 & 0.378\\
+FLAME$^{5}$ & 0.392 & 0.381 & 0.357 & 0.406 & 0.406 & 0.392 & 0.393 & 0.381 & 0.394 & 0.381 & 0.388\\
+XAI-weight & 0.392 & 0.388 & 0.357 & 0.382 & 0.330 & 0.392 & 0.388 & 0.086 & 0.393 & \textbf{0.388} & 0.345\\
+SHERPA-style & 0.395 & 0.384 & \textbf{0.386} & 0.366 & 0.358 & \textbf{0.394} & \textbf{0.396} & 0.301 & 0.396 & 0.328 & 0.368\\
+Ref-recall (control) & 0.400 & 0.353 & 0.346 & 0.390 & 0.392 & 0.389 & 0.374 & 0.353 & 0.403 & 0.351 & 0.372\\
+\midrule
+EDGuard & 0.398 & 0.353 & 0.348 & 0.389 & 0.391 & 0.388 & 0.385 & 0.353 & \textbf{0.407} & 0.351 & 0.374\\
+\bottomrule
+\end{tabular}}
+\end{table*}

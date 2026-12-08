@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Attacks aimed at the explanation layer, CIC-IoT2023, 20\% attackers, ten seeds: macro-F1, and malicious / honest gateways removed per round (\%). $^{\dagger}$/$^{\ast}$: EDGuard significantly better/worse (paired Wilcoxon, Holm over the seven rules).}
+\label{tab:evasion}
+\small
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Explanation-aware evasion} & \multicolumn{2}{c}{Sleeper (every 3rd round)}\\
+Rule & F1 & Removed & F1 & Removed\\
+\midrule
+Median & 0.577 & 0 / 0 & 0.593 & 0 / 0\\
+Clip + median & 0.575 & 0 / 0 & 0.593 & 0 / 0\\
+Multi-Krum & 0.577 & 59 / 10 & 0.579 & 25 / 19\\
+DnC & 0.583 & 83 / 8 & 0.588 & 40 / 19\\
+FLTrust & 0.517$^{\dagger}$ & 61 / 18 & 0.525$^{\dagger}$ & 30 / 18\\
+FLAME & 0.562 & 0 / 0 & 0.587 & 0 / 0\\
+Ref-recall (control) & 0.582 & 10 / 0 & 0.593 & 0 / 0\\
+\midrule
+EDGuard & 0.575 & 0 / 0 & 0.592 & 8 / 2\\
+\bottomrule
+\end{tabular}
+\end{table}

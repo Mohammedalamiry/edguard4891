@@ -1,0 +1,45 @@
+{
+ "classes": [
+  "Normal",
+  "DDoS",
+  "Injection",
+  "Scanning",
+  "MITM",
+  "Malware"
+ ],
+ "n_features": 46,
+ "distinct_vectors": 2100,
+ "test_vectors": 420,
+ "train_counts": {
+  "Normal": 32000,
+  "DDoS": 32000,
+  "Injection": 32000,
+  "Scanning": 32000,
+  "MITM": 1132,
+  "Malware": 32000
+ },
+ "test_counts": {
+  "Normal": 8000,
+  "DDoS": 8000,
+  "Injection": 8000,
+  "Scanning": 8000,
+  "MITM": 91,
+  "Malware": 8000
+ },
+ "available_train": {
+  "Normal": 47069,
+  "DDoS": 218627,
+  "Injection": 71544,
+  "Scanning": 41933,
+  "MITM": 1132,
+  "Malware": 76792
+ },
+ "available_test": {
+  "Normal": 13255,
+  "DDoS": 22496,
+  "Injection": 33208,
+  "Scanning": 41862,
+  "MITM": 91,
+  "Malware": 18971
+ }
+}

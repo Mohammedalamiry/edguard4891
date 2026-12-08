@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Gateways removed per round on CIC-IoT2023 (mean over 30 rounds and ten seeds), as malicious removed / honest removed, in \%. FoolsGold counts as removing a gateway when its weight is zero. The coordinate-wise median removes nobody by construction.}
+\label{tab:removal}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccc}
+\toprule
+Attack & Multi-Krum & Bulyan & DnC & FoolsGold & FLTrust & FLAME & SHERPA (HDBSCAN) & EDGuard\\
+\midrule
+No attack & -- / 10 & -- / 20 & -- / 12 & -- / 51 & -- / 18 & -- / 0 & -- / 51 & -- / 3\\
+LF & 60 / 10 & 55 / 36 & 84 / 7 & 98 / 50 & 62 / 17 & 0 / 0 & 75 / 43 & 20 / 1\\
+TLF & 40 / 15 & 53 / 37 & 49 / 19 & 40 / 57 & 43 / 18 & 0 / 0 & 69 / 46 & 15 / 2\\
+SF$\times$1 & 32 / 17 & 54 / 36 & 49 / 18 & 27 / 58 & 87 / 18 & 0 / 0 & 65 / 49 & 2 / 3\\
+SF$\times$3 & 99 / 0 & 100 / 25 & 71 / 10 & 42 / 65 & 87 / 18 & 0 / 0 & 95 / 33 & 46 / 1\\
+LIE & 0 / 25 & 0 / 50 & 0 / 29 & 100 / 49 & 2 / 17 & 0 / 0 & 3 / 76 & 0 / 7\\
+Min-Max & 14 / 22 & 31 / 42 & 74 / 11 & 100 / 50 & 6 / 18 & 0 / 0 & 46 / 56 & 0 / 3\\
+Sybil & 60 / 10 & 55 / 36 & 84 / 7 & 98 / 50 & 62 / 17 & 0 / 0 & 57 / 52 & 20 / 1\\
+Backdoor & 49 / 13 & 65 / 34 & 38 / 21 & 37 / 52 & 31 / 16 & 0 / 0 & 77 / 44 & 17 / 1\\
+Adaptive & 11 / 22 & 41 / 40 & 24 / 25 & 78 / 48 & 29 / 17 & 0 / 0 & 38 / 48 & 0 / 1\\
+\bottomrule
+\end{tabular}}
+\end{table*}

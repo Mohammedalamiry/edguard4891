@@ -1,0 +1,33 @@
+{
+ "rows_loaded": 3579609,
+ "rows_after_cleaning": 2171590,
+ "class_counts_after_cleaning": {
+  "DDoS": 1371909,
+  "DoS": 426847,
+  "Mirai": 198242,
+  "Benign": 83841,
+  "Recon": 52317,
+  "Spoofing": 35522,
+  "Web": 1902,
+  "BruteForce": 1010
+ },
+ "class_counts_sampled": {
+  "Benign": 40000,
+  "DDoS": 40000,
+  "DoS": 40000,
+  "Mirai": 40000,
+  "Recon": 40000,
+  "Spoofing": 35522,
+  "Web": 1902,
+  "BruteForce": 1010
+ },
+ "n_features": 39,
+ "cap_per_class": 40000,
+ "files": [
+  "Merged01.csv",
+  "Merged02.csv",
+  "Merged03.csv",
+  "Merged04.csv",
+  "Merged05.csv"
+ ]
+}

@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering
+\caption{Macro-F1 on CIC-IoT2023 ($\alpha=0.5$, 20\% malicious gateways), mean of the last five rounds over ten seeds. 95\% CI half-widths range from 0.000 to 0.182 (median 0.015); every cell with its CI is in the repository. Bold: best mean in the column. $^{\dagger}$/$^{\ast}$: EDGuard significantly better/worse than that rule (paired Wilcoxon, Holm-corrected within each attack, $p<0.05$). ``Mean'' averages the nine attacks and excludes the no-attack column.}
+\label{tab:main_cic}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccccccccccc}
+\toprule
+Rule & No attack & LF & TLF & SF$\times$1 & SF$\times$3 & LIE & Min-Max & Sybil & Backdoor & Adaptive & Mean\\
+\midrule
+FedAvg & 0.596 & 0.546 & 0.593 & 0.535 & 0.357$^{\dagger}$ & 0.596 & 0.585 & 0.036$^{\dagger}$ & 0.597 & 0.546 & 0.488\\
+Median & \textbf{0.603} & 0.576 & \textbf{0.599} & \textbf{0.569} & 0.573$^{\dagger}$ & 0.594$^{\ast}$ & 0.590$^{\ast}$ & 0.576 & 0.599 & \textbf{0.577} & 0.584\\
+Trim. mean & 0.598 & 0.569 & 0.597 & 0.560 & 0.550$^{\dagger}$ & \textbf{0.597}$^{\ast}$ & 0.586 & 0.569 & 0.599 & 0.569 & 0.577\\
+Multi-Krum & 0.588 & 0.578 & 0.584 & 0.542 & \textbf{0.595} & 0.580 & 0.566 & 0.578 & 0.581 & 0.553 & 0.573\\
+Bulyan & 0.590 & 0.570 & 0.582 & 0.553 & 0.584 & 0.561$^{\dagger}$ & 0.562 & 0.570 & 0.583 & 0.567 & 0.570\\
+Geo. median & 0.590$^{\dagger}$ & 0.570 & 0.590 & 0.548 & 0.553$^{\dagger}$ & 0.578$^{\dagger}$ & 0.583 & 0.570 & 0.592 & 0.570 & 0.573\\
+CClip & 0.594 & 0.547$^{\dagger}$ & 0.594 & 0.547$^{\dagger}$ & 0.329$^{\dagger}$ & 0.594 & 0.586 & 0.547$^{\dagger}$ & 0.596 & 0.547$^{\dagger}$ & 0.543\\
+DnC & 0.588 & \textbf{0.583} & 0.584 & 0.557 & 0.555$^{\dagger}$ & 0.583 & \textbf{0.594} & \textbf{0.583} & 0.590 & 0.572 & 0.578\\
+FoolsGold & 0.536 & 0.510 & 0.540$^{\dagger}$ & 0.361$^{\dagger}$ & 0.238$^{\dagger}$ & 0.508$^{\dagger}$ & 0.512 & 0.510$^{\dagger}$ & 0.536 & 0.508$^{\dagger}$ & 0.469\\
+FLTrust & 0.524$^{\dagger}$ & 0.517$^{\dagger}$ & 0.526$^{\dagger}$ & 0.521$^{\dagger}$ & 0.521$^{\dagger}$ & 0.541$^{\dagger}$ & 0.547 & 0.517$^{\dagger}$ & 0.524$^{\dagger}$ & 0.523 & 0.526\\
+FLAME & 0.591 & 0.562 & 0.591 & 0.535$^{\dagger}$ & 0.526$^{\dagger}$ & 0.587 & 0.583 & 0.562 & 0.591 & 0.562 & 0.566\\
+XAI-weight & 0.596 & 0.570 & 0.593 & 0.540 & 0.481$^{\dagger}$ & 0.592 & 0.578 & 0.062$^{\dagger}$ & 0.594 & 0.570 & 0.509\\
+XAI-weight (equal) & 0.593 & 0.570 & 0.592 & 0.541$^{\dagger}$ & 0.491$^{\dagger}$ & 0.590 & 0.578 & 0.570 & 0.593 & 0.570 & 0.566\\
+SHERPA-style & 0.545 & 0.536 & 0.544 & 0.428$^{\dagger}$ & 0.421$^{\dagger}$ & 0.558 & 0.548 & 0.308 & 0.556$^{\dagger}$ & 0.493$^{\dagger}$ & 0.488\\
+SHERPA (HDBSCAN) & 0.564 & 0.526 & 0.559$^{\dagger}$ & 0.505$^{\dagger}$ & 0.555$^{\dagger}$ & 0.554$^{\dagger}$ & 0.545 & 0.330$^{\dagger}$ & 0.551$^{\dagger}$ & 0.453 & 0.509\\
+Ref-recall (control) & 0.602 & \textbf{0.583} & \textbf{0.599} & 0.567 & 0.582 & 0.589 & 0.585 & \textbf{0.583} & \textbf{0.600} & 0.576 & 0.585\\
+\midrule
+EDGuard & 0.600 & 0.580 & 0.596 & 0.566 & 0.590 & 0.587 & 0.585 & 0.580 & 0.597 & 0.575 & 0.584\\
+\bottomrule
+\end{tabular}}
+\end{table*}
